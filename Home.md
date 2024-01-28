@@ -14,8 +14,11 @@ In this lab, we reviewed some of the most important parts of Python before movin
 
 ## Loops and Lists
 When working with lists, they are supposed to be formatted:
+
 '''python
+
 fib = [1,2,3,5,8,13,21,34,55,84]
+
 '''
 
 ## Graphs, Plots, and Diagrams
