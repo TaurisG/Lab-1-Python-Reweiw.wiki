@@ -5,21 +5,21 @@ The goal of this lab is to review some of the most important parts of Python.
 In this lab, we reviewed some of the most important parts of Python before moving on to more complex ideas and topics. We reviewed creating and adjusting lists, for and while loops, conditionals, functions, and plots.
 
 ## Functions
-'''python
+```python
 
 
 
-'''
+```
 ## Conditionals 
 
 ## Loops and Lists
 When working with lists, they are supposed to be formatted:
 
-'''python
+```python
 
 fib = [1,2,3,5,8,13,21,34,55,84]
 
-'''
+```
 
 ## Graphs, Plots, and Diagrams
 
